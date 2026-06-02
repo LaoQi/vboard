@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">VBoard</string>
+    <string name="tab_connection">连接</string>
+    <string name="tab_keyboard">键盘</string>
+    <string name="tab_text">文本</string>
+    <string name="state_idle">空闲</string>
+    <string name="state_registering">注册中…</string>
+    <string name="state_registered">已注册，等待连接</string>
+    <string name="state_connecting">连接中…</string>
+    <string name="state_connected">已连接</string>
+    <string name="state_disconnected">已断开</string>
+    <string name="state_error">错误</string>
+    <string name="btn_start">开始</string>
+    <string name="btn_stop">停止</string>
+    <string name="btn_connect">连接</string>
+    <string name="btn_disconnect">断开</string>
+    <string name="btn_send_text">发送文本</string>
+    <string name="hint_text_input">在此输入要发送的文本…</string>
+    <string name="label_key_delay">按键间隔 (ms)</string>
+    <string name="permission_required">需要蓝牙权限</string>
+    <string name="btn_grant_permission">授权</string>
+</resources>
